@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Réserver une session — AquaFix</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav-header">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Aqua<strong>Fix</strong></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#comment">Comment ça marche</a>
+        <a href="index.html#tarifs">Tarifs</a>
+        <a href="reservation.html" class="nav-cta active">Réserver une session</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#comment">Comment ça marche</a>
+      <a href="index.html#tarifs">Tarifs</a>
+      <a href="reservation.html" class="nav-cta">Réserver une session</a>
+    </div>
+  </header>
+
+  <!-- PAGE RÉSERVATION -->
+  <main class="reservation-page">
+    <div class="reservation-layout">
+
+      <!-- COLONNE GAUCHE : formulaire -->
+      <div class="reservation-form-col">
+        <div class="res-header">
+          <a href="index.html" class="back-link">← Retour à l'accueil</a>
+          <h1>Réserver une session</h1>
+          <p>Remplissez le formulaire, choisissez votre créneau, et rejoignez la visio en un clic.</p>
+        </div>
+
+        <!-- ÉTAPE 1 : Infos client -->
+        <div class="form-section" id="step1">
+          <div class="form-step-label">
+            <span class="step-badge">1</span> Vos informations
+          </div>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="prenom">Prénom</label>
+              <input type="text" id="prenom" placeholder="Jean" />
+            </div>
+            <div class="form-group">
+              <label for="nom">Nom</label>
+              <input type="text" id="nom" placeholder="Dupont" />
+            </div>
+            <div class="form-group full">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" placeholder="jean@exemple.fr" />
+            </div>
+            <div class="form-group full">
+              <label for="telephone">Téléphone</label>
+              <input type="tel" id="telephone" placeholder="06 12 34 56 78" />
+            </div>
+          </div>
+        </div>
+
+        <!-- ÉTAPE 2 : Type de problème -->
+        <div class="form-section" id="step2">
+          <div class="form-step-label">
+            <span class="step-badge">2</span> Votre problème
+          </div>
+          <div class="problem-grid">
+            <button class="problem-btn" data-value="eau">💧 Traitement de l'eau</button>
+            <button class="problem-btn" data-value="pompe">⚙️ Pompe & filtration</button>
+            <button class="problem-btn" data-value="chauffage">🌡️ Chauffage & PAC</button>
+            <button class="problem-btn" data-value="electrique">🔌 Électricité</button>
+            <button class="problem-btn" data-value="liner">🩹 Liner & fuite</button>
+            <button class="problem-btn" data-value="autre">❓ Autre</button>
+          </div>
+          <div class="form-group full" style="margin-top:1rem">
+            <label for="description">Décrivez brièvement le problème</label>
+            <textarea id="description" rows="4" placeholder="Ex : Ma pompe fait un bruit de ronflement depuis hier matin et le débit semble réduit..."></textarea>
+          </div>
+        </div>
+
+        <!-- ÉTAPE 3 : Formule -->
+        <div class="form-section" id="step3">
+          <div class="form-step-label">
+            <span class="step-badge">3</span> Choisissez votre formule
+          </div>
+          <div class="formule-grid">
+            <label class="formule-card">
+              <input type="radio" name="formule" value="diagnostic" />
+              <div class="formule-content">
+                <div class="formule-name">Diagnostic</div>
+                <div class="formule-price">29 €</div>
+                <div class="formule-desc">30 min — Identification du problème</div>
+              </div>
+            </label>
+            <label class="formule-card selected">
+              <input type="radio" name="formule" value="reparation" checked />
+              <div class="formule-content">
+                <div class="formule-name">Réparation guidée ⭐</div>
+                <div class="formule-price">59 €</div>
+                <div class="formule-desc">1h — Guidage complet pas à pas</div>
+              </div>
+            </label>
+            <label class="formule-card">
+              <input type="radio" name="formule" value="abonnement" />
+              <div class="formule-content">
+                <div class="formule-name">Abonnement annuel</div>
+                <div class="formule-price">149 €/an</div>
+                <div class="formule-desc">Sessions illimitées</div>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- BOUTON VALIDER -->
+        <div class="form-submit">
+          <button class="btn-primary btn-full" id="submitBtn" onclick="showVisio()">
+            Confirmer et rejoindre la session vidéo →
+          </button>
+          <p class="form-note">🔒 Paiement sécurisé — Remboursé si le problème n'est pas résolu</p>
+        </div>
+      </div>
+
+      <!-- COLONNE DROITE : visio Whereby -->
+      <div class="visio-col" id="visioCol">
+        <div class="visio-waiting" id="visioWaiting">
+          <div class="visio-icon">🎥</div>
+          <h3>La session vidéo apparaîtra ici</h3>
+          <p>Remplissez le formulaire et confirmez votre réservation pour accéder à la salle vidéo.</p>
+          <div class="visio-features">
+            <div class="visio-feature">✓ Fonctionne dans votre navigateur</div>
+            <div class="visio-feature">✓ Aucune installation requise</div>
+            <div class="visio-feature">✓ Compatible mobile & tablette</div>
+          </div>
+        </div>
+
+        <!-- L'iframe Whereby s'affiche ici après validation -->
+        <!-- 
+          ╔══════════════════════════════════════════════════════════╗
+          ║  INSTRUCTION POUR TON POTE :                            ║
+          ║  1. Créer un compte sur whereby.com (gratuit)           ║
+          ║  2. Créer une salle permanente, ex: "aquafix-support"   ║
+          ║  3. Remplacer l'URL ci-dessous par son lien de salle    ║
+          ║  Exemple : https://whereby.com/aquafix-support          ║
+          ╚══════════════════════════════════════════════════════════╝
+        -->
+        <div class="visio-frame-wrapper" id="visioFrame" style="display:none">
+          <div class="visio-frame-header">
+            <span class="live-dot"></span>
+            <span>Session en direct — AquaFix Support</span>
+          </div>
+          <iframe
+            id="wherebyIframe"
+            src=""
+            allow="camera; microphone; fullscreen; speaker; display-capture"
+            style="width:100%; height:520px; border:none; border-radius:0 0 16px 16px;"
+            title="Session vidéo AquaFix"
+          ></iframe>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+
+  <script>
+    // ══════════════════════════════════════════════
+    // REMPLACER CETTE URL PAR LA VRAIE SALLE WHEREBY
+    // ══════════════════════════════════════════════
+    const WHEREBY_ROOM_URL = "https://whereby.com/aquafix-support";
+
+    function showVisio() {
+      const prenom = document.getElementById("prenom").value.trim();
+      const email  = document.getElementById("email").value.trim();
+
+      if (!prenom || !email) {
+        alert("Merci de renseigner votre prénom et votre e-mail avant de continuer.");
+        return;
+      }
+
+      // Masquer le message d'attente
+      document.getElementById("visioWaiting").style.display = "none";
+
+      // Injecter l'URL Whereby et afficher l'iframe
+      const iframe = document.getElementById("wherebyIframe");
+      iframe.src = WHEREBY_ROOM_URL + "?displayName=" + encodeURIComponent(prenom);
+      document.getElementById("visioFrame").style.display = "block";
+
+      // Scroll vers la visio sur mobile
+      if (window.innerWidth < 900) {
+        document.getElementById("visioCol").scrollIntoView({ behavior: "smooth" });
+      }
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaFix — Réparation de piscine à distance</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav-header">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Aqua<strong>Fix</strong></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#comment">Comment ça marche</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="reservation.html" class="nav-cta">Réserver une session</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services">Services</a>
+      <a href="#comment">Comment ça marche</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="reservation.html" class="nav-cta">Réserver une session</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="wave wave-1"></div>
+      <div class="wave wave-2"></div>
+      <div class="wave wave-3"></div>
+      <div class="bubble b1"></div>
+      <div class="bubble b2"></div>
+      <div class="bubble b3"></div>
+      <div class="bubble b4"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🔧 Expert piscine en ligne</div>
+      <h1 class="hero-title">
+        Votre piscine réparée<br />
+        <em>sans attendre,</em><br />
+        sans déplacement
+      </h1>
+      <p class="hero-desc">
+        Un technicien certifié vous guide en vidéo pour diagnostiquer et réparer
+        votre piscine en temps réel. Économisez le déplacement, résolvez le problème aujourd'hui.
+      </p>
+      <div class="hero-actions">
+        <a href="reservation.html" class="btn-primary">Démarrer une session vidéo</a>
+        <a href="#comment" class="btn-ghost">Voir comment ça marche</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Clients aidés</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">Problèmes résolus</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat">
+          <span class="stat-num">30 min</span>
+          <span class="stat-label">Délai moyen</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="pool-card">
+        <div class="pool-card-top">
+          <div class="pool-screen">
+            <div class="pool-water"></div>
+            <div class="pool-tech-badge">
+              <span class="live-dot"></span> En direct
+            </div>
+          </div>
+        </div>
+        <div class="pool-card-info">
+          <p class="pool-card-name">Nicolas — Technicien</p>
+          <p class="pool-card-status">🟢 Disponible maintenant</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Ce qu'on répare</span>
+        <h2>Tous les problèmes de piscine,<br />résolus à distance</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">💧</div>
+          <h3>Traitement de l'eau</h3>
+          <p>Eau verte, trouble ou irritante ? On analyse et on prescrit le bon traitement étape par étape.</p>
+          <ul><li>Équilibre pH & chlore</li><li>Algues & bactéries</li><li>Eau laiteuse ou colorée</li></ul>
+        </div>
+        <div class="service-card featured">
+          <div class="service-icon">⚙️</div>
+          <h3>Pompes & filtration</h3>
+          <p>Bruit anormal, débit faible, filtre colmaté — diagnostic en direct avec vos yeux et les nôtres.</p>
+          <ul><li>Pompe qui ne démarre pas</li><li>Filtre à sable ou cartouche</li><li>Prise d'air & fuites</li></ul>
+          <span class="card-badge">Le + demandé</span>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🌡️</div>
+          <h3>Chauffage & PAC</h3>
+          <p>Pompe à chaleur qui chauffe mal ou s'arrête ? On vous guide dans le diagnostic sans démontage.</p>
+          <ul><li>PAC thermodynamique</li><li>Résistance électrique</li><li>Régulation & thermostat</li></ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔌</div>
+          <h3>Électricité & domotique</h3>
+          <p>Programmateur, électrolyseur, éclairage LED — on identifie la panne et on vous guide.</p>
+          <ul><li>Programmateur défaillant</li><li>Électrolyseur au sel</li><li>Éclairage subaquatique</li></ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🩹</div>
+          <h3>Liner & étanchéité</h3>
+          <p>Fuite d'eau ou liner abîmé ? On localise la source à distance et on explique la réparation.</p>
+          <ul><li>Localisation de fuite</li><li>Réparation liner</li><li>Joints & skimmers</li></ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🛒</div>
+          <h3>Conseil achat & entretien</h3>
+          <p>Vous achetez une piscine ou un équipement ? On vous conseille avant l'achat pour éviter les erreurs.</p>
+          <ul><li>Choix du modèle</li><li>Plan d'entretien annuel</li><li>Hivernage & remise en route</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENT ÇA MARCHE -->
+  <section class="how" id="comment">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">Simple & rapide</span>
+        <h2>En 3 étapes,<br />votre piscine est réparée</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Réservez votre créneau</h3>
+            <p>Choisissez un horaire disponible et décrivez brièvement votre problème. Aucun logiciel à installer.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Rejoignez la salle vidéo</h3>
+            <p>Cliquez sur le lien reçu par e-mail. La session s'ouvre dans votre navigateur, sur téléphone ou PC.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Filmez, on vous guide</h3>
+            <p>Pointez votre caméra sur votre installation. Le technicien voit tout et vous guide pas à pas.</p>
+          </div>
+        </div>
+      </div>
+      <div class="how-cta">
+        <a href="reservation.html" class="btn-primary">Réserver maintenant</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TARIFS -->
+  <section class="tarifs" id="tarifs">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Tarifs transparents</span>
+        <h2>Payez seulement ce dont<br />vous avez besoin</h2>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-name">Diagnostic</div>
+          <div class="pricing-price"><span>29</span> €</div>
+          <div class="pricing-desc">Session de 30 min pour identifier le problème</div>
+          <ul class="pricing-features">
+            <li>✓ Appel vidéo HD</li>
+            <li>✓ Rapport écrit par e-mail</li>
+            <li>✓ Liste des pièces nécessaires</li>
+            <li class="no">✗ Guidage réparation</li>
+          </ul>
+          <a href="reservation.html" class="btn-outline">Choisir</a>
+        </div>
+        <div class="pricing-card popular">
+          <div class="pricing-badge">⭐ Populaire</div>
+          <div class="pricing-name">Réparation guidée</div>
+          <div class="pricing-price"><span>59</span> €</div>
+          <div class="pricing-desc">Session de 1h avec guidage complet pas à pas</div>
+          <ul class="pricing-features">
+            <li>✓ Appel vidéo HD</li>
+            <li>✓ Rapport écrit par e-mail</li>
+            <li>✓ Liste des pièces nécessaires</li>
+            <li>✓ Guidage réparation complet</li>
+          </ul>
+          <a href="reservation.html" class="btn-primary">Choisir</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-name">Abonnement annuel</div>
+          <div class="pricing-price"><span>149</span> €<small>/an</small></div>
+          <div class="pricing-desc">Sessions illimitées + suivi personnalisé</div>
+          <ul class="pricing-features">
+            <li>✓ Sessions illimitées</li>
+            <li>✓ Suivi personnalisé</li>
+            <li>✓ Rappels entretien saisonnier</li>
+            <li>✓ Priorité de réservation</li>
+          </ul>
+          <a href="reservation.html" class="btn-outline">Choisir</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon">◈</span>
+            <span class="logo-text">Aqua<strong>Fix</strong></span>
+          </a>
+          <p>Le spécialiste de la réparation de piscine à distance.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <a href="#services">Services</a>
+          <a href="#comment">Comment ça marche</a>
+          <a href="#tarifs">Tarifs</a>
+          <a href="reservation.html">Réserver</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>contact@aquafix.fr</p>
+          <p>Du lundi au samedi, 9h–19h</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 AquaFix — Tous droits réservés</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
